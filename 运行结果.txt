@@ -1,0 +1,63 @@
+案例1：
+{
+    "Transaction Hash": "0x7fdee03ffb227454946852b815b6b86d38e77e6190985c1816b41a8a7b790ea0",
+    "Swaps": [
+        {
+            "Sender": "0x3b6ef09907a14361201876574b20AFD3bbbe83Ab",
+            "Recipient": "0x3b6ef09907a14361201876574b20AFD3bbbe83Ab",
+            "Pool Address": "0xb65859E27e7baC92F806C04258372e3bE314A502",
+            "Token In": {
+                "Symbol": "USDT",
+                "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+                "Amount": 2.32
+            },
+            "Token Out": {
+                "Symbol": "UBX",
+                "Address": "0xF5B5eFc906513b4344EbAbCF47A04901f99F09f3",
+                "Amount": 1892132.0
+            }
+        }
+    ]
+}
+案例2：
+{
+    "Transaction Hash": "0xdc090d22f2f05a21fa914e60353b313d0cc43f8e896e6316da69b0a43982a48f",
+    "Swaps": [
+        {
+            "Sender": "0xd351415Dbf2d7Ec7683E77E958e594a1C77f65de",
+            "Recipient": "0xd351415Dbf2d7Ec7683E77E958e594a1C77f65de",
+            "Pool Address": "0x88e6A0c2dDD26FEEb64F039a2c41296FcB3f5640",
+            "Token In": {
+                "Symbol": "WETH",
+                "Address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+                "Amount": 0.001
+            },
+            "Token Out": {
+                "Symbol": "USDC",
+                "Address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+                "Amount": 2.340585
+            }
+        }
+    ]
+}
+案例3：
+{
+    "Transaction Hash": "0xccd01ee496123900cba45b45fa6a15b87f89b7ef64be154c2cc9c46d464c4266",
+    "Swaps": [
+        {
+            "Sender": "0xae2Fc483527B8EF99EB5D9B44875F005ba1FaE13",
+            "Recipient": "0x1f2F10D1C40777AE1Da742455c65828FF36Df387",
+            "Pool Address": "0x9B96128A3F770FAF7a882Af4b0156E6976feD3d0",
+            "Token In": {
+                "Symbol": "USDT",
+                "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+                "Amount": 133.017141
+            },
+            "Token Out": {
+                "Symbol": "PEPE",
+                "Address": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
+                "Amount": 32523950.829728205
+            }
+        }
+    ]
+}
